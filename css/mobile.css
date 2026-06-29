@@ -1,0 +1,282 @@
+/* ===== МОБИЛЬНЫЕ СТИЛИ ===== */
+@media (max-width: 1200px) {
+    .header-title {
+        font-size: 3.5rem;
+    }
+    
+    .section-title {
+        font-size: 2.8rem;
+    }
+    
+    .gallery-slider {
+        height: 500px;
+    }
+}
+
+@media (max-width: 992px) {
+    .collections-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+    
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+}
+
+@media (max-width: 768px) {
+    /* Шапка */
+    .header {
+        min-height: 600px;
+    }
+    
+    .header-title {
+        font-size: 2.8rem;
+    }
+    
+    .header-subtitle {
+        font-size: 1.4rem;
+    }
+    
+    .header-btn {
+        padding: 1rem 2.5rem;
+        font-size: 1.1rem;
+    }
+    
+    /* Навигация */
+    .nav-menu {
+        display: none;
+    }
+    
+    .burger-menu {
+        display: flex;
+    }
+    
+    /* Мобильное меню */
+    .mobile-menu {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: var(--bg-card);
+        z-index: 1000;
+        transform: translateX(-100%);
+        transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        padding: 6rem 2rem 2rem;
+        display: flex;
+        flex-direction: column;
+    }
+    
+    .mobile-menu.active {
+        transform: translateX(0);
+    }
+    
+    .close-menu {
+        position: absolute;
+        top: 2rem;
+        right: 2rem;
+        background: transparent;
+        border: none;
+        color: var(--primary-color);
+        font-size: 2rem;
+        cursor: pointer;
+        z-index: 1001;
+    }
+    
+    .mobile-menu ul {
+        list-style: none;
+        margin-top: 2rem;
+    }
+    
+    .mobile-menu li {
+        margin-bottom: 1.5rem;
+    }
+    
+    .mobile-menu a {
+        color: var(--text-dark);
+        text-decoration: none;
+        font-size: 1.4rem;
+        display: block;
+        padding: 1rem;
+        border-radius: 10px;
+        transition: var(--transition);
+    }
+    
+    .mobile-menu a:hover {
+        background-color: var(--light-accent);
+        color: var(--secondary-color);
+        padding-left: 1.5rem;
+    }
+    
+    .contact-btn-mobile {
+        width: 100%;
+        padding: 1.2rem;
+        background: linear-gradient(45deg, var(--secondary-color), var(--accent-color));
+        color: white;
+        border: none;
+        border-radius: 10px;
+        font-family: 'Open Sans', sans-serif;
+        font-size: 1.2rem;
+        font-weight: 600;
+        cursor: pointer;
+        margin-top: 2rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+    }
+    
+    /* Основной контент */
+    .main {
+        padding: 3rem 1.5rem;
+    }
+    
+    .section-title {
+        font-size: 2.3rem;
+    }
+    
+    .section-subtitle {
+        font-size: 1.1rem;
+        margin-bottom: 3rem;
+    }
+    
+    /* Галерея */
+    .gallery-section {
+        margin-bottom: 4rem;
+    }
+    
+    .slide-img {
+        height: 400px;
+    }
+    
+    .slide-caption {
+        padding: 2rem 1.5rem 1.5rem;
+    }
+    
+    .slide-caption h3 {
+        font-size: 2rem;
+    }
+    
+    .slide-caption p {
+        font-size: 1rem;
+    }
+    
+    .gallery-controls {
+        padding: 0 1.5rem;
+        bottom: 1.5rem;
+    }
+    
+    /* Таблица */
+    .table-section {
+        padding: 2.5rem 1.5rem;
+        margin-bottom: 4rem;
+    }
+    
+    .poets-table th,
+    .poets-table td {
+        padding: 1rem;
+        font-size: 0.9rem;
+    }
+    
+    /* Коллекции */
+    .collection-card {
+        padding: 2rem;
+    }
+    
+    .collection-card h3 {
+        font-size: 1.8rem;
+    }
+    
+    /* Форма */
+    .form-section {
+        padding: 2.5rem 1.5rem;
+    }
+    
+    /* Подвал */
+    .footer {
+        padding: 3rem 1.5rem 1.5rem;
+    }
+    
+    .footer-container {
+        gap: 2.5rem;
+    }
+    
+    .footer-section h4 {
+        font-size: 1.5rem;
+    }
+    
+    .social-icons a {
+        width: 45px;
+        height: 45px;
+        font-size: 1.2rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .header-title {
+        font-size: 2.2rem;
+    }
+    
+    .header-subtitle {
+        font-size: 1.2rem;
+    }
+    
+    .nav {
+        padding: 1rem;
+    }
+    
+    .logo span {
+        font-size: 1.5rem;
+    }
+    
+    .logo i {
+        font-size: 1.8rem;
+    }
+    
+    .section-title {
+        font-size: 2rem;
+    }
+    
+    .slide-img {
+        height: 300px;
+    }
+    
+    .slide-caption h3 {
+        font-size: 1.6rem;
+    }
+    
+    .gallery-btn {
+        width: 40px;
+        height: 40px;
+    }
+    
+    .gallery-dot {
+        width: 12px;
+        height: 12px;
+    }
+    
+    .collection-card {
+        padding: 1.5rem;
+    }
+    
+    .collection-icon {
+        font-size: 2.8rem;
+    }
+    
+    .form-group {
+        margin-bottom: 1.5rem;
+    }
+    
+    .form-group input,
+    .form-group textarea,
+    .form-group select {
+        padding: 0.8rem 1.2rem;
+    }
+    
+    .submit-btn {
+        padding: 1.1rem;
+        font-size: 1.1rem;
+    }
+}

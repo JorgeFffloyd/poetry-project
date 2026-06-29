@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Электронный поэтический сборник</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/mobile.css" media="(max-width: 768px)">
+    <link rel="icon" type="image/x-icon" href="https://img.icons8.com/color/96/000000/poetry.png">
+</head>
+<body>
+    <header class="header">
+        <video autoplay muted loop class="header-video">
+            <source src="video.mp4" type="video/mp4">
+            Ваш браузер не поддерживает видео.
+        </video>
+        <div class="video-overlay"></div>
+        
+        <nav class="nav">
+            <div class="nav-container">
+                <a href="#" class="logo">
+                    <i class="fas fa-feather-alt"></i>
+                    <span>Поэтический сборник</span>
+                </a>
+                
+                <ul class="nav-menu">
+                    <li><a href="#home">Главная</a></li>
+                    <li class="dropdown">
+                        <a href="#poets">Поэты <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#classic">Классики</a></li>
+                            <li><a href="#modern">Современники</a></li>
+                            <li><a href="#foreign">Зарубежные</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#gallery">Галерея</a></li>
+                    <li><a href="#table">Хронология</a></li>
+                    <li><a href="#collections">Сборники</a></li>
+                    <li><a href="#" id="profileLink" style="display:none;">
+                        <i class="fas fa-user"></i> Профиль
+                    </a></li>
+                    <li><button class="contact-btn" id="contactBtn">
+                        <i class="fas fa-envelope"></i> Связь с нами
+                    </button></li>
+                </ul>
+                
+                <button class="burger-menu" id="burgerBtn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+        
+        <div class="mobile-menu" id="mobileMenu">
+            <button class="close-menu" id="closeMenuBtn">
+                <i class="fas fa-times"></i>
+            </button>
+            <ul>
+                <li><a href="#home">Главная</a></li>
+                <li><a href="#poets">Поэты</a></li>
+                <li><a href="#gallery">Галерея</a></li>
+                <li><a href="#table">Хронология</a></li>
+                <li><a href="#collections">Сборники</a></li>
+                <li><a href="#" id="profileLinkMobile" style="display:none;">
+                    <i class="fas fa-user"></i> Профиль
+                </a></li>
+                <li><button class="contact-btn-mobile" id="contactBtnMobile">
+                    <i class="fas fa-envelope"></i> Связь с нами
+                </button></li>
+            </ul>
+        </div>
+        
+        <div class="header-content">
+            <h1 class="header-title">Электронный поэтический сборник</h1>
+            <p class="header-subtitle">Исследуйте мир поэзии через цифровое пространство</p>
+            <a href="#gallery" class="header-btn">Начать путешествие</a>
+        </div>
+    </header>
+
+    <main class="main">
+        <!-- Галерея -->
+        <section class="gallery-section" id="gallery">
+            <h2 class="section-title">Галерея поэзии</h2>
+            <p class="section-subtitle">Визуальное путешествие по миру стихов</p>
+            
+            <div class="gallery-container">
+                <div class="gallery-slider">
+                    <div class="gallery-slide active">
+                        <img src="images/image12.jpg" alt="Книга поэзии" class="slide-img">
+                        <div class="slide-caption">
+                            <h3>Золотой век</h3>
+                            <p>Пушкин, Лермонтов, Тютчев</p>
+                        </div>
+                    </div>
+                    <div class="gallery-slide">
+                        <img src="images/image13.jpg" alt="Перо и чернила" class="slide-img">
+                        <div class="slide-caption">
+                            <h3>Серебряный век</h3>
+                            <p>Ахматова, Цветаева, Блок</p>
+                        </div>
+                    </div>
+                    <div class="gallery-slide">
+                        <img src="images/image14.jpg" alt="Библиотека" class="slide-img">
+                        <div class="slide-caption">
+                            <h3>Библиотека поэта</h3>
+                            <p>Коллекции редких изданий</p>
+                        </div>
+                    </div>
+                    <div class="gallery-slide">
+                        <img src="images/image15.jpg" alt="Поэт" class="slide-img">
+                        <div class="slide-caption">
+                            <h3>Современная поэзия</h3>
+                            <p>Новые голоса и формы</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-controls">
+                    <button class="gallery-btn prev-btn">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <div class="gallery-dots">
+                        <span class="gallery-dot active"></span>
+                        <span class="gallery-dot"></span>
+                        <span class="gallery-dot"></span>
+                        <span class="gallery-dot"></span>
+                    </div>
+                    <button class="gallery-btn next-btn">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Таблица -->
+        <section class="table-section" id="table">
+            <h2 class="section-title">Хронология русских поэтов</h2>
+            <p class="section-subtitle">Основные периоды и представители</p>
+            
+            <div class="table-container">
+                <table class="poets-table">
+                    <thead>
+                        <tr>
+                            <th>Поэт</th>
+                            <th>Годы жизни</th>
+                            <th>Период</th>
+                            <th>Направление</th>
+                            <th>Известные произведения</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Александр Пушкин</strong></td>
+                            <td>1799-1837</td>
+                            <td>Золотой век</td>
+                            <td>Романтизм, реализм</td>
+                            <td>"Евгений Онегин", "Руслан и Людмила"</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Михаил Лермонтов</strong></td>
+                            <td>1814-1841</td>
+                            <td>Золотой век</td>
+                            <td>Романтизм</td>
+                            <td>"Герой нашего времени", "Мцыри"</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Анна Ахматова</strong></td>
+                            <td>1889-1966</td>
+                            <td>Серебряный век</td>
+                            <td>Акмеизм</td>
+                            <td>"Реквием", "Вечер"</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Владимир Маяковский</strong></td>
+                            <td>1893-1930</td>
+                            <td>Серебряный век</td>
+                            <td>Футуризм</td>
+                            <td>"Облако в штанах", "Клоп"</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Сергей Есенин</strong></td>
+                            <td>1895-1925</td>
+                            <td>Серебряный век</td>
+                            <td>Имажинизм</td>
+                            <td>"Чёрный человек", "Анна Снегина"</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Марина Цветаева</strong></td>
+                            <td>1892-1941</td>
+                            <td>Серебряный век</td>
+                            <td>Символизм</td>
+                            <td>"Лебединый стан", "Поэма конца"</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Иосиф Бродский</strong></td>
+                            <td>1940-1996</td>
+                            <td>Современный</td>
+                            <td>Модернизм</td>
+                            <td>"Часть речи", "Урания"</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Коллекции -->
+        <section class="collections-section" id="collections">
+            <h2 class="section-title">Поэтические сборники</h2>
+            <p class="section-subtitle">Коллекции для чтения и изучения</p>
+            
+            <div class="collections-grid">
+                <div class="collection-card">
+                    <div class="collection-icon">
+                        <i class="fas fa-crown"></i>
+                    </div>
+                    <h3>Золотой век</h3>
+                    <p>Пушкин, Лермонтов, Жуковский, Баратынский</p>
+                    <ul class="collection-list">
+                        <li>Евгений Онегин</li>
+                        <li>Герой нашего времени</li>
+                        <li>Светлана</li>
+                    </ul>
+                    <a href="#" class="collection-link">Изучить →</a>
+                </div>
+                
+                <div class="collection-card">
+                    <div class="collection-icon">
+                        <i class="fas fa-moon"></i>
+                    </div>
+                    <h3>Серебряный век</h3>
+                    <p>Ахматова, Цветаева, Блок, Гумилёв</p>
+                    <ul class="collection-list">
+                        <li>Реквием</li>
+                        <li>Двенадцать</li>
+                        <li>Вечер</li>
+                    </ul>
+                    <a href="#" class="collection-link">Изучить →</a>
+                </div>
+                
+                <div class="collection-card">
+                    <div class="collection-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h3>Современная поэзия</h3>
+                    <p>Бродский, Пригов, Рубинштейн, Гандлевский</p>
+                    <ul class="collection-list">
+                        <li>Часть речи</li>
+                        <li>Стихи о Родине</li>
+                        <li>Регулярное письмо</li>
+                    </ul>
+                    <a href="#" class="collection-link">Изучить →</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Форма -->
+        <section class="form-section" id="contact">
+            <h2 class="section-title">Предложите своё стихотворение</h2>
+            <p class="section-subtitle">Поделитесь творчеством с сообществом</p>
+            
+            <form class="poetry-form" id="poetryForm" 
+                  action="backend/index.php?action=submit" method="POST">
+                
+                <input type="hidden" name="nojs" value="1">
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="name">Ваше имя *</label>
+                        <input type="text" id="name" name="name" placeholder="Иван Иванов" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Ваш email *</label>
+                        <input type="email" id="email" name="email" placeholder="ivan@example.com" required>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="title">Название стихотворения</label>
+                    <input type="text" id="title" name="title" placeholder="Белая берёза...">
+                </div>
+                
+                <div class="form-group">
+                    <label for="poem">Текст стихотворения *</label>
+                    <textarea id="poem" name="poem" placeholder="Введите текст вашего стихотворения..." rows="6" required></textarea>
+                </div>
+                
+                <div class="form-group">
+                    <label for="period">Период поэзии</label>
+                    <select id="period" name="period">
+                        <option value="">Выберите период</option>
+                        <option value="golden">Золотой век</option>
+                        <option value="silver">Серебряный век</option>
+                        <option value="modern">Современная поэзия</option>
+                        <option value="experimental">Экспериментальная</option>
+                    </select>
+                </div>
+                
+                <div class="form-group checkbox-group">
+                    <input type="checkbox" id="agree" name="agree" value="1" required>
+                    <label for="agree">Я согласен(а) с публикацией стихотворения на сайте</label>
+                </div>
+                
+                <div class="form-group checkbox-group">
+                    <input type="checkbox" id="newsletter" name="newsletter" value="1">
+                    <label for="newsletter">Подписаться на новости о поэзии</label>
+                </div>
+                
+                <button type="submit" class="submit-btn" id="submitBtn">
+                    <span>Отправить стихотворение</span>
+                    <div class="spinner hidden" id="spinner"></div>
+                </button>
+                
+                <div class="form-message" id="formMessage"></div>
+            </form>
+            
+            <div class="registration-result hidden" id="registrationResult">
+                <div class="result-card">
+                    <h3><i class="fas fa-check-circle"></i> Регистрация успешна!</h3>
+                    <div class="result-credentials">
+                        <p><strong>Логин:</strong> <span id="resultLogin"></span></p>
+                        <p><strong>Пароль:</strong> <span id="resultPassword"></span></p>
+                    </div>
+                    <a href="#" id="resultProfileLink" class="result-profile-link">
+                        <i class="fas fa-user"></i> Перейти в профиль
+                    </a>
+                    <button class="result-close-btn" id="resultCloseBtn">
+                        <i class="fas fa-times"></i> Закрыть
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <div class="footer-logo">
+                    <i class="fas fa-feather-alt"></i>
+                    <h3>Электронный поэтический сборник</h3>
+                </div>
+                <p>Проект посвящён сохранению и популяризации поэтического наследия.</p>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Разделы</h4>
+                <ul class="footer-links">
+                    <li><a href="#home">Главная</a></li>
+                    <li><a href="#gallery">Галерея</a></li>
+                    <li><a href="#table">Хронология</a></li>
+                    <li><a href="#collections">Сборники</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Контакты</h4>
+                <ul class="footer-links">
+                    <li><i class="fas fa-envelope"></i> poetry@example.com</li>
+                    <li><i class="fas fa-phone"></i> +7 (999) 123-45-67</li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Социальные сети</h4>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-vk"></i></a>
+                    <a href="#"><i class="fab fa-telegram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2024 Электронный поэтический сборник. Все права защищены.</p>
+            <p>Образовательный проект по веб-разработке</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

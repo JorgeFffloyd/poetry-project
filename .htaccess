@@ -1,0 +1,12 @@
+RewriteEngine On
+
+# Перенаправление всех API запросов на index.php
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^api/(.*)$ backend/index.php?action=$1 [QSA,L]
+
+# Защита файлов данных
+<Files "users.json">
+    Order Deny,Allow
+    Deny from all
+</Files>
